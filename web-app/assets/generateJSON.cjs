@@ -6,7 +6,7 @@ const path = 'dailyGames.json';
 // Number of games per day
 let numGames = 5;
 // Amount of iterations (days) to generate
-let numIterations = 365;
+let numIterations = 3650;
 
 
 // Load existing data 
